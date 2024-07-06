@@ -4,5 +4,5 @@
 
 ### Termine
 
-* weekly schedule: mondays 5 pm  :calendar:
-* next date: friday, 4 pm, online :calendar:
+* weekly schedule: mondays 5 pm starting on 07/15  :calendar:
+* next date: friday, 07/12, 4 pm, online :calendar:
