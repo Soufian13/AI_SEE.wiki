@@ -1,4 +1,4 @@
-# Meeting Documentaions
+# Meeting Documentations
 
 ## 2024/07/06, Saturday, Project KickOff
 
