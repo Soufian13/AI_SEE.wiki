@@ -1,3 +1,15 @@
+# Kaggle Notebook
+
+ROB MULLA 
+Sentiment Analysis Python 🤗 [Youtube Tutorial]
+[https://www.kaggle.com/code/robikscube/sentiment-analysis-python-youtube-tutorial/notebook#The-End](https://www.kaggle.com/code/robikscube/sentiment-analysis-python-youtube-tutorial/notebook#The-End)
+[https://www.youtube.com/watch?v=QpzMWQvxXWk](https://www.youtube.com/watch?v=QpzMWQvxXWk)
+
+License
+This Notebook has been released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0) open source license.
+
+
+
 # Data Set
 
 [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
