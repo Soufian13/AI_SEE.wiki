@@ -12,8 +12,7 @@
 
 The project we have in mind is still too thin on the ground in terms of training, but it has a good approach and we'll be looking for data that we have specified in the Miro before our meeting on Monday online at 7pm.
 
-Data we are looking for: Reviews of any kind, at least 100 reviews per user
-Each review must have a star rating and review in text form
+Data we are looking for: Reviews of any kind, at least 100 reviews per user, each review must have a star rating and review in text form
 
 
 
