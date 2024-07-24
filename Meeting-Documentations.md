@@ -5,7 +5,7 @@
 * weekly schedule: mondays 7 pm starting on 07/15  :calendar:
 
 
-## "24.07.2024
+## 24.07.2024
 
 - Vorstellung der potenziell nutzbaren Modelle: Es wurde sich für das Modell Huggingface BERT entschieden
 - Vorstellung der Roadmap
