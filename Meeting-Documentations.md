@@ -1,12 +1,30 @@
 # Meeting Documentations
 
-## 2024/07/06, Saturday, Project KickOff
-
 ### Termine
 
 * weekly schedule: mondays 7 pm starting on 07/15  :calendar:
-* next date: friday, 07/12, 4 pm, online, just 15 minutes for questions/problems :calendar:
+* next date: Wednesday, 24/12, 6 pm, online :calendar:
 
+## 20.07.2024: Besprechung der aktuellen Idee und Organisation der Zusammenarbeit
+
+Weiterbesprechung der aktuellen Idee
+
+Diskussion über die Fortschritte und Anpassungen der Idee: Durchgang des ausgewählten Kaggle-Projekts
+
+Nachvollziehen der einzelnen Schritte des Projekts
+Analyse und Verstehen der Methodik und verwendeten Techniken
+Organisation der Zusammenarbeit über Google Colab
+
+Besprechung der Möglichkeiten zur gemeinsamen Arbeit in Google Colab
+Festlegung der Arbeitsweise und Aufgabenverteilung
+
+## 17.07.2024
+
+Es wurden die recherchierte Datensätze präsentiert, die für das weitere Projekt verwendet werden sollen
+Die vorgestellten Datensätze müssen bestimmte Kriterien erfüllen:
+Sternebewertung: Die Bewertung in Form von Sternen.
+Review-Text: Der Text der Bewertungen.
+UserID: Die Identifikationsnummer der Benutzer, die die Bewertungen abgegeben haben.
 
 ## 2024/07/12, Friday, short meeting, online:
 
@@ -14,7 +32,12 @@ The project we have in mind is still too thin on the ground in terms of training
 
 Data we are looking for: Reviews of any kind, at least 100 reviews per user, each review must have a star rating and review in text form
 
+## 06.07.2024: Project Kick Off
 
+Zuweisung der Gruppen -> Unser Mentor war nicht vor Ort, daher hat Tag die Rolle mit übernommen
+Erstes Brainstorming verschiedener Ideen, die wir verfolgen könnten. Zum Sammeln wurde ein Miro-Board erstellt: https://miro.com/app/board/uXjVK1YnNwc=/ Ergänzend dazu hat Tag eine Idee vorgestellt: "Wir können einen Algorithmus bauen, der Bücher anhand der Sterne und Anzahl der Bewertungen fair bewertet.
+Wir haben ein fertiges Coding-Projekt auf Kaggle gefunden und uns entschieden dieses als Grundlage für die weitere Arbeit zu nutzen: https://www.kaggle.com/code/robikscube/time-series-forecasting-with-machine-learning-yt
+Es wurde festgelegt sich einen Eindruck darüber zu machen und beim nächsten Meeting die Eignung zu besprechen.
 
 
 
