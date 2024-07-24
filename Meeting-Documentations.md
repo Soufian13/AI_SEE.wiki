@@ -3,7 +3,14 @@
 ### Termine
 
 * weekly schedule: mondays 7 pm starting on 07/15  :calendar:
-* next date: Wednesday, 24/12, 6 pm, online :calendar:
+
+
+## "24.07.2024
+
+- Vorstellung der potenziell nutzbaren Modelle: Es wurde sich für das Modell Huggingface BERT entschieden
+- Vorstellung der Roadmap
+- Wir erstellen jeder ein eigenes Jupyter Notebook und probieren den Code und das Modell dort aus, am Montag tragen wir die Ergebnisse im gemeinsamen Notebook zusammen
+
 
 ## 20.07.2024: Besprechung der aktuellen Idee und Organisation der Zusammenarbeit
 
