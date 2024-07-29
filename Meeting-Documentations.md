@@ -4,6 +4,16 @@
 
 * weekly schedule: mondays 7 pm starting on 07/15  :calendar:
 
+## 29.07.2024
+- Der erarbeitet Code wurde vorgestellt
+- Erkanntes Problem: Der Datensatz (wir benötigen den ganzen) ist riesig und es braucht sehr viel Zeit die Analyse durchlaufen zu lassen
+- wir Fragen Tech und Nicolai nach einer Lösung im Slack Channel
+- Cara lässt die Analyse mit dem ganzen Datensatz durchlaufen und gibt bescheid, sobald es durchgelaufen ist
+- evtl. spontane Sitzung Ende der Woche, um sich gemeinsam die Ergebnisse anzuschauen
+- Montag wird der Code dann zsmgeführt und eine verbesserte Version geschrieben (aber nicht nochmal durchlaufen lassen)
+
+
+
 
 ## 24.07.2024
 
